@@ -1,0 +1,405 @@
+{
+ "id": "date",
+ "number": 5,
+ "title": "Свидание с умным телефоном",
+ "description": "Витя производит впечатление на Машу. Впечатление остаётся надолго.",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 50.58,
+ "cast": [
+  {
+   "id": "vitya",
+   "name": "Витя",
+   "role": "главный герой, самопровозглашённый гений",
+   "voice": "6ada82e315e648b6a30a2e2210844cbf",
+   "voiceName": "Дерзкий Парень",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "masha",
+   "name": "Маша",
+   "role": "девушка, на которую Витя производит впечатление",
+   "voice": "d567e990d9ad433892ed15ecfd70ce54",
+   "voiceName": "Молодой Женский Голос",
+   "color": "#FF6F7D"
+  },
+  {
+   "id": "gena",
+   "name": "Гена",
+   "role": "официант, видевший всё",
+   "voice": "563736b1eb904cb29572f5eb5d9c46d2",
+   "voiceName": "Анатолий",
+   "color": "#C9C3B6"
+  }
+ ],
+ "segments": [
+  {
+   "index": 0,
+   "start": 0,
+   "frames": 79,
+   "action": "Витя протягивает букет — это кактус.",
+   "face": "влюблённая улыбка",
+   "line": {
+    "speaker": "vitya",
+    "text": "Маша, это тебе. Цветы, которые не вянут!",
+    "emotion": "happy",
+    "lead": 0.18,
+    "speech": 2.808,
+    "quietStart": 0
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start": 79,
+   "frames": 22,
+   "action": "Маша берёт горшочек из его руки.",
+   "face": "любопытство",
+   "line": null,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.596
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "start": 101,
+   "frames": 32,
+   "action": "Маша разглядывает подарок.",
+   "face": "ровный взгляд",
+   "line": {
+    "speaker": "masha",
+    "text": "Это кактус.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 0.852,
+    "quietStart": 79
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 133,
+   "frames": 82,
+   "action": "Рука на сердце.",
+   "face": "пафос",
+   "line": {
+    "speaker": "vitya",
+    "text": "Как и мои чувства. Колючие, зато навсегда!",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 2.948,
+    "quietStart": 111
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 215,
+   "frames": 71,
+   "action": "Маша ставит кактус на стол.",
+   "face": "вежливый интерес",
+   "line": {
+    "speaker": "masha",
+    "text": "Ладно. А чем ты вообще занимаешься?",
+    "emotion": "think",
+    "lead": 0.18,
+    "speech": 2.474,
+    "quietStart": 193
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 286,
+   "frames": 31,
+   "action": "Витя берёт телефон и поднимает для селфи.",
+   "face": "хитрость",
+   "line": null,
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.646
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "start": 317,
+   "frames": 99,
+   "action": "Витя целится телефоном.",
+   "face": "широкая улыбка",
+   "line": {
+    "speaker": "vitya",
+    "text": "Я эксперт по смартфонам. Селфи на память, улыбаемся!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 3.641,
+    "quietStart": 264
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 416,
+   "frames": 56,
+   "action": "Крупно всплывает снимок: только лоб и кепка.",
+   "face": "сарказм",
+   "line": {
+    "speaker": "masha",
+    "text": "Ты сфоткал только свой лоб.",
+    "emotion": "sarcastic",
+    "lead": 0.18,
+    "speech": 1.852,
+    "quietStart": 363
+   },
+   "sfx": [
+    {
+     "name": "shutter",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "start": 472,
+   "frames": 67,
+   "action": "Витя объясняет композицию.",
+   "face": "гордость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Это лучшая часть кадра. Там мозг!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.32,
+    "quietStart": 419
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 539,
+   "frames": 75,
+   "action": "Кладёт телефон, берёт стакан.",
+   "face": "аристократ",
+   "line": {
+    "speaker": "vitya",
+    "text": "А ещё я знаток этикета. Смотри и учись.",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 2.628,
+    "quietStart": 486
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 614,
+   "frames": 48,
+   "action": "Подносит стакан ко рту и выпивает до дна.",
+   "face": "блаженство",
+   "line": null,
+   "sfx": [
+    {
+     "name": "slurp",
+     "at": 0.76
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "start": 662,
+   "frames": 38,
+   "action": "Маша недовольна.",
+   "face": "злость",
+   "line": {
+    "speaker": "masha",
+    "text": "Это был мой сок.",
+    "emotion": "angry",
+    "lead": 0.18,
+    "speech": 1.083,
+    "quietStart": 561
+   },
+   "sfx": []
+  },
+  {
+   "index": 12,
+   "start": 700,
+   "frames": 80,
+   "action": "Ставит пустой стакан, показывает большой палец.",
+   "face": "рыцарь",
+   "line": {
+    "speaker": "vitya",
+    "text": "Я проверял, не отравлен ли. Не благодари!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.872,
+    "quietStart": 599
+   },
+   "sfx": []
+  },
+  {
+   "index": 13,
+   "start": 780,
+   "frames": 22,
+   "action": "Появляется официант Гена.",
+   "face": "ожидание",
+   "line": null,
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "start": 802,
+   "frames": 50,
+   "action": "Гена предъявляет счёт.",
+   "face": "усы и равнодушие",
+   "line": {
+    "speaker": "gena",
+    "text": "С вас три тысячи рублей.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.622,
+    "quietStart": 679
+   },
+   "sfx": []
+  },
+  {
+   "index": 15,
+   "start": 852,
+   "frames": 55,
+   "action": "Витя командует телефону.",
+   "face": "щедрость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Легко! Телефон, оплати!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 1.795,
+    "quietStart": 729
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": 2.062
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "start": 907,
+   "frames": 49,
+   "action": "Крупно: телефон светит фонариком.",
+   "face": "конфуз",
+   "line": {
+    "speaker": "vitya",
+    "text": "…Он включил фонарик.",
+    "emotion": "embarrassed",
+    "lead": 0.18,
+    "speech": 1.551,
+    "quietStart": 784
+   },
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "start": 956,
+   "frames": 47,
+   "action": "Гена непреклонен.",
+   "face": "невозмутимость",
+   "line": {
+    "speaker": "gena",
+    "text": "Фонариками не берём.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.468,
+    "quietStart": 833
+   },
+   "sfx": []
+  },
+  {
+   "index": 18,
+   "start": 1003,
+   "frames": 49,
+   "action": "Маша вздыхает.",
+   "face": "усталость",
+   "line": {
+    "speaker": "masha",
+    "text": "Ладно, я сама заплачу.",
+    "emotion": "sad",
+    "lead": 0.18,
+    "speech": 1.558,
+    "quietStart": 880
+   },
+   "sfx": []
+  },
+  {
+   "index": 19,
+   "start": 1052,
+   "frames": 66,
+   "action": "Витя подмигивает официанту.",
+   "face": "победитель",
+   "line": {
+    "speaker": "vitya",
+    "text": "Видал, Гена? Мой план сработал!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.256,
+    "quietStart": 929
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "start": 1118,
+   "frames": 65,
+   "action": "Неожиданная финальная шутка.",
+   "face": "довольный Гена",
+   "line": {
+    "speaker": "gena",
+    "text": "Посуду будете мыть вы. Стратег.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.243,
+    "quietStart": 995
+   },
+   "sfx": []
+  },
+  {
+   "index": 21,
+   "start": 1183,
+   "frames": 31,
+   "action": "",
+   "face": "",
+   "line": null,
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 0.129
+    }
+   ]
+  }
+ ]
+}

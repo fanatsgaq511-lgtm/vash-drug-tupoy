@@ -1,0 +1,369 @@
+{
+ "id": "egg",
+ "number": 1,
+ "title": "Яичница от гения",
+ "description": "Витя готовит завтрак по науке. Наука не выдерживает.",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 53.29,
+ "cast": [
+  {
+   "id": "vitya",
+   "name": "Витя",
+   "role": "главный герой, самопровозглашённый гений",
+   "voice": "6ada82e315e648b6a30a2e2210844cbf",
+   "voiceName": "Дерзкий Парень",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "lyoha",
+   "name": "Лёха",
+   "role": "лучший друг, голос здравого смысла",
+   "voice": "c962ed46edfd419abc530d1e33a7435f",
+   "voiceName": "Молодой Русский Рассказчик",
+   "color": "#3BB7A5"
+  },
+  {
+   "id": "zina",
+   "name": "Тётя Зина",
+   "role": "соседка, слышит всё через стену",
+   "voice": "2a1036d645634680b3cc69aeeb60375b",
+   "voiceName": "Спокойный женский голос",
+   "color": "#B583D9"
+  }
+ ],
+ "segments": [
+  {
+   "index": 0,
+   "start": 0,
+   "frames": 95,
+   "action": "Витя за плитой гордо показывает большой палец. Лёха рядом.",
+   "face": "гордая улыбка с щербинкой, брови вверх",
+   "line": {
+    "speaker": "vitya",
+    "text": "Лёха, садись. Сейчас будет завтрак уровня мишлен!",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 3.487,
+    "quietStart": 0
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.079
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start": 95,
+   "frames": 58,
+   "action": "Крупный план Лёхи.",
+   "face": "прикрытые веки, ухмылка",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Ты же в прошлый раз сжёг воду.",
+    "emotion": "sarcastic",
+    "lead": 0.18,
+    "speech": 1.929,
+    "quietStart": 95
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 153,
+   "frames": 75,
+   "action": "Витя задирает подбородок.",
+   "face": "самодовольный прищур",
+   "line": {
+    "speaker": "vitya",
+    "text": "Не сжёг, а выпарил. Это высокая кухня!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.641,
+    "quietStart": 153
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 228,
+   "frames": 36,
+   "action": "Витя берёт яйцо из лотка пальцами и торжественно поднимает.",
+   "face": "восторг",
+   "line": null,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.75
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "start": 264,
+   "frames": 82,
+   "action": "Витя замахивается яйцом.",
+   "face": "азарт",
+   "line": {
+    "speaker": "vitya",
+    "text": "Смотри, как разбивают яйцо настоящие шефы!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 2.942,
+    "quietStart": 228
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 346,
+   "frames": 34,
+   "action": "Яйцо разбивается о лоб. Желток стекает.",
+   "face": "шок, глаза вверх на желток",
+   "line": null,
+   "sfx": [
+    {
+     "name": "splat",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "start": 380,
+   "frames": 58,
+   "action": "Лёха невозмутимо комментирует.",
+   "face": "каменное лицо",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Они разбивают о миску, Витя.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.942,
+    "quietStart": 310
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 438,
+   "frames": 111,
+   "action": "Витя стучит пальцем по лбу.",
+   "face": "полная уверенность",
+   "line": {
+    "speaker": "vitya",
+    "text": "Миска для слабаков. Мой лоб — профессиональный инструмент!",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 4.132,
+    "quietStart": 368
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 549,
+   "frames": 98,
+   "action": "В сковороду летит яйцо прямо в скорлупе.",
+   "face": "озарение",
+   "line": {
+    "speaker": "vitya",
+    "text": "Второе яйцо пойдёт целиком. Скорлупа — это кальций!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 3.594,
+    "quietStart": 479
+   },
+   "sfx": [
+    {
+     "name": "crack",
+     "at": 2.246
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "start": 647,
+   "frames": 114,
+   "action": "Витя пальцами выкручивает ручку плиты до упора. Вспыхивает пламя.",
+   "face": "восторг",
+   "line": {
+    "speaker": "vitya",
+    "text": "А теперь огонь на максимум. Чем горячее, тем быстрее. Физика!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 4.262,
+    "quietStart": 577
+   },
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 2.85
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "start": 761,
+   "frames": 41,
+   "action": "Дым. Лёха в тревоге.",
+   "face": "расширенные глаза",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Витя… она горит.",
+    "emotion": "scared",
+    "lead": 0.18,
+    "speech": 1.243,
+    "quietStart": 691
+   },
+   "sfx": [
+    {
+     "name": "sizzle",
+     "at": 0.171
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "start": 802,
+   "frames": 69,
+   "action": "Огонь растёт, а Витя доволен.",
+   "face": "спокойствие среди катастрофы",
+   "line": {
+    "speaker": "vitya",
+    "text": "Это не горит. Это карамелизуется!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.397,
+    "quietStart": 732
+   },
+   "sfx": [
+    {
+     "name": "sizzle",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "start": 871,
+   "frames": 38,
+   "action": "Взрыв на плите. Оба отшатываются.",
+   "face": "ужас",
+   "line": null,
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "start": 909,
+   "frames": 75,
+   "action": "Витя берёт сковороду за ручку и поднимает чёрный комок.",
+   "face": "гордость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Идеально! Яичница хорошей прожарки.",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 2.628,
+    "quietStart": 801
+   },
+   "sfx": []
+  },
+  {
+   "index": 14,
+   "start": 984,
+   "frames": 30,
+   "action": "Крупный план.",
+   "face": "усталость",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Это уголь.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 0.775,
+    "quietStart": 876
+   },
+   "sfx": []
+  },
+  {
+   "index": 15,
+   "start": 1014,
+   "frames": 86,
+   "action": "Витя сияет со сковородой.",
+   "face": "восторг гения",
+   "line": {
+    "speaker": "vitya",
+    "text": "Вот именно! Я изобрёл топливо. Я миллионер!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 3.095,
+    "quietStart": 906
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "start": 1100,
+   "frames": 80,
+   "action": "Появляется закопчённая тётя Зина и тычет пальцем.",
+   "face": "ярость",
+   "line": {
+    "speaker": "zina",
+    "text": "Миллионер! Ты мне весь потолок закоптил!",
+    "emotion": "angry",
+    "lead": 0.18,
+    "speech": 2.858,
+    "quietStart": 992
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "start": 1180,
+   "frames": 75,
+   "action": "Финальная шутка: Витя краснеет.",
+   "face": "смущённая улыбка",
+   "line": {
+    "speaker": "vitya",
+    "text": "Тётя Зина… это не копоть. Это дизайн.",
+    "emotion": "embarrassed",
+    "lead": 0.18,
+    "speech": 2.634,
+    "quietStart": 1072
+   },
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 2.812
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "start": 1255,
+   "frames": 24,
+   "action": "",
+   "face": "",
+   "line": null,
+   "sfx": []
+  }
+ ]
+}

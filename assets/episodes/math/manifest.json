@@ -1,0 +1,355 @@
+{
+ "id": "math",
+ "number": 4,
+ "title": "Профессор Витя",
+ "description": "Два плюс два равно пять, и у Вити есть доказательство.",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 48.12,
+ "cast": [
+  {
+   "id": "vitya",
+   "name": "Витя",
+   "role": "главный герой, самопровозглашённый гений",
+   "voice": "6ada82e315e648b6a30a2e2210844cbf",
+   "voiceName": "Дерзкий Парень",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "lyoha",
+   "name": "Лёха",
+   "role": "лучший друг, голос здравого смысла",
+   "voice": "c962ed46edfd419abc530d1e33a7435f",
+   "voiceName": "Молодой Русский Рассказчик",
+   "color": "#3BB7A5"
+  },
+  {
+   "id": "zina",
+   "name": "Тётя Зина",
+   "role": "соседка, слышит всё через стену",
+   "voice": "2a1036d645634680b3cc69aeeb60375b",
+   "voiceName": "Спокойный женский голос",
+   "color": "#B583D9"
+  }
+ ],
+ "segments": [
+  {
+   "index": 0,
+   "start": 0,
+   "frames": 93,
+   "action": "Витя у доски, палец вверх.",
+   "face": "профессорская важность",
+   "line": {
+    "speaker": "vitya",
+    "text": "Внимание, класс! Сегодня я научу вас математике.",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 3.41,
+    "quietStart": 0
+   },
+   "sfx": [
+    {
+     "name": "bell",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start": 93,
+   "frames": 42,
+   "action": "Единственный ученик.",
+   "face": "скука",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Класс — это я один.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.28,
+    "quietStart": 93
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 135,
+   "frames": 29,
+   "action": "Витя берёт мел пальцами.",
+   "face": "задумчивость",
+   "line": null,
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.725
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "start": 164,
+   "frames": 125,
+   "action": "Витя пишет мелом: 2+2=5. Мел касается доски и оставляет след.",
+   "face": "язык мысли, взгляд на мел",
+   "line": {
+    "speaker": "vitya",
+    "text": "Записываем крупно: два плюс два равно… пять!",
+    "emotion": "think",
+    "lead": 0.18,
+    "speech": 3.012,
+    "quietStart": 135
+   },
+   "sfx": [
+    {
+     "name": "scribble",
+     "at": 0.937
+    },
+    {
+     "name": "scribble",
+     "at": 1.875
+    },
+    {
+     "name": "scribble",
+     "at": 2.865
+    },
+    {
+     "name": "scribble",
+     "at": 3.854
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "start": 289,
+   "frames": 56,
+   "action": "Лёха указывает на доску.",
+   "face": "недоумение",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Четыре, Витя. Там четыре.",
+    "emotion": "confused",
+    "lead": 0.18,
+    "speech": 1.872,
+    "quietStart": 260
+   },
+   "sfx": []
+  },
+  {
+   "index": 5,
+   "start": 345,
+   "frames": 109,
+   "action": "Витя прищуривается.",
+   "face": "заговорщик",
+   "line": {
+    "speaker": "vitya",
+    "text": "Четыре — это для обычных людей. У меня есть доказательство.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 4.055,
+    "quietStart": 316
+   },
+   "sfx": []
+  },
+  {
+   "index": 6,
+   "start": 454,
+   "frames": 80,
+   "action": "Витя начинает опыт.",
+   "face": "азарт учёного",
+   "line": {
+    "speaker": "vitya",
+    "text": "Берём двух котов и ещё двух котов. Считай!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 2.858,
+    "quietStart": 425
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 534,
+   "frames": 43,
+   "action": "Лёха считает.",
+   "face": "терпение на исходе",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Будет четыре кота.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.314,
+    "quietStart": 505
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 577,
+   "frames": 38,
+   "action": "В класс въезжает кот.",
+   "face": "изумление",
+   "line": null,
+   "sfx": [
+    {
+     "name": "meow",
+     "at": 0.475
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "start": 615,
+   "frames": 62,
+   "action": "Витя торжественно показывает на кота.",
+   "face": "ликование",
+   "line": {
+    "speaker": "vitya",
+    "text": "А вот и пятый! Наука доказана!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 2.089,
+    "quietStart": 548
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "start": 677,
+   "frames": 65,
+   "action": "Разумное замечание.",
+   "face": "сарказм",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Первых четырёх ты тоже не принёс.",
+    "emotion": "sarcastic",
+    "lead": 0.18,
+    "speech": 2.237,
+    "quietStart": 610
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 742,
+   "frames": 68,
+   "action": "Витя стучит себя по лбу.",
+   "face": "гений",
+   "line": {
+    "speaker": "vitya",
+    "text": "Они в уме. Ум — это тоже помещение!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.363,
+    "quietStart": 675
+   },
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.85
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "start": 810,
+   "frames": 29,
+   "action": "Врывается хозяйка кота.",
+   "face": "гнев",
+   "line": null,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "start": 839,
+   "frames": 88,
+   "action": "Тётя Зина защищает кота.",
+   "face": "ярость",
+   "line": {
+    "speaker": "zina",
+    "text": "Это не пятый. Это мой Барсик. И он вам не цифра!",
+    "emotion": "angry",
+    "lead": 0.18,
+    "speech": 3.172,
+    "quietStart": 743
+   },
+   "sfx": []
+  },
+  {
+   "index": 14,
+   "start": 927,
+   "frames": 88,
+   "action": "Теория трещит.",
+   "face": "растерянность",
+   "line": {
+    "speaker": "vitya",
+    "text": "Тогда два плюс два равно четыре… и один Барсик.",
+    "emotion": "confused",
+    "lead": 0.18,
+    "speech": 3.166,
+    "quietStart": 831
+   },
+   "sfx": []
+  },
+  {
+   "index": 15,
+   "start": 1015,
+   "frames": 63,
+   "action": "Ирония.",
+   "face": "ухмылка",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Нобелевская премия уже близко.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.16,
+    "quietStart": 919
+   },
+   "sfx": []
+  },
+  {
+   "index": 16,
+   "start": 1078,
+   "frames": 51,
+   "action": "Финальная шутка: Витя поглаживает кепку.",
+   "face": "абсолютное счастье",
+   "line": {
+    "speaker": "vitya",
+    "text": "Знаю. Уже глажу кепку!",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 1.628,
+    "quietStart": 982
+   },
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 2.019
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "start": 1129,
+   "frames": 26,
+   "action": "",
+   "face": "",
+   "line": null,
+   "sfx": [
+    {
+     "name": "meow",
+     "at": 0.217
+    }
+   ]
+  }
+ ]
+}

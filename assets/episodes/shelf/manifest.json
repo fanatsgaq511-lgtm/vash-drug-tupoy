@@ -1,0 +1,333 @@
+{
+ "id": "shelf",
+ "number": 3,
+ "title": "Инструкция для слабаков",
+ "description": "Стул из сорока восьми деталей, ноль инструкций и один гений.",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 45.42,
+ "cast": [
+  {
+   "id": "vitya",
+   "name": "Витя",
+   "role": "главный герой, самопровозглашённый гений",
+   "voice": "6ada82e315e648b6a30a2e2210844cbf",
+   "voiceName": "Дерзкий Парень",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "lyoha",
+   "name": "Лёха",
+   "role": "лучший друг, голос здравого смысла",
+   "voice": "c962ed46edfd419abc530d1e33a7435f",
+   "voiceName": "Молодой Русский Рассказчик",
+   "color": "#3BB7A5"
+  },
+  {
+   "id": "zina",
+   "name": "Тётя Зина",
+   "role": "соседка, слышит всё через стену",
+   "voice": "2a1036d645634680b3cc69aeeb60375b",
+   "voiceName": "Спокойный женский голос",
+   "color": "#B583D9"
+  }
+ ],
+ "segments": [
+  {
+   "index": 0,
+   "start": 0,
+   "frames": 89,
+   "action": "Лёха держит инструкцию, на полу коробка с мебелью.",
+   "face": "деловитость",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Тут сорок восемь деталей. Давай по инструкции.",
+    "emotion": "neutral",
+    "lead": 0.18,
+    "speech": 3.243,
+    "quietStart": 0
+   },
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start": 89,
+   "frames": 74,
+   "action": "Витя философски разводит рукой.",
+   "face": "мудрец",
+   "line": {
+    "speaker": "vitya",
+    "text": "Инструкция — это просто чьё-то мнение.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.588,
+    "quietStart": 89
+   },
+   "sfx": []
+  },
+  {
+   "index": 2,
+   "start": 163,
+   "frames": 41,
+   "action": "Витя выхватывает инструкцию и выбрасывает за кадр.",
+   "face": "дерзость",
+   "line": null,
+   "sfx": [
+    {
+     "name": "whoosh",
+     "at": 1.025
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "start": 204,
+   "frames": 82,
+   "action": "Витя шевелит пальцами перед лицом.",
+   "face": "вдохновение",
+   "line": {
+    "speaker": "vitya",
+    "text": "Настоящий мастер чувствует дерево руками!",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 2.929,
+    "quietStart": 163
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 286,
+   "frames": 53,
+   "action": "Витя присел и яростно колотит молотком по доскам.",
+   "face": "свирепая сосредоточенность",
+   "line": null,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.839
+    },
+    {
+     "name": "knock",
+     "at": 1.546
+    },
+    {
+     "name": "knock",
+     "at": 2.164
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "start": 339,
+   "frames": 86,
+   "action": "Посреди комнаты — кривое нечто.",
+   "face": "триумф",
+   "line": {
+    "speaker": "vitya",
+    "text": "Готово! Дизайнерский стул. Швеция плачет!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 3.095,
+    "quietStart": 245
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "start": 425,
+   "frames": 60,
+   "action": "Крупный план Лёхи.",
+   "face": "скепсис",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Она плачет по другой причине.",
+    "emotion": "sarcastic",
+    "lead": 0.18,
+    "speech": 2.006,
+    "quietStart": 331
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 485,
+   "frames": 63,
+   "action": "Лёха разводит рукой.",
+   "face": "недоумение",
+   "line": {
+    "speaker": "lyoha",
+    "text": "И куда делись двадцать шурупов?",
+    "emotion": "confused",
+    "lead": 0.18,
+    "speech": 2.16,
+    "quietStart": 391
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 548,
+   "frames": 82,
+   "action": "Витя объясняет.",
+   "face": "самодовольство",
+   "line": {
+    "speaker": "vitya",
+    "text": "Это бонус от производителя. За мой талант!",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.935,
+    "quietStart": 454
+   },
+   "sfx": []
+  },
+  {
+   "index": 9,
+   "start": 630,
+   "frames": 60,
+   "action": "Витя осторожно садится на творение.",
+   "face": "блаженство",
+   "line": {
+    "speaker": "vitya",
+    "text": "Смотри, выдержит даже гения!",
+    "emotion": "happy",
+    "lead": 0.18,
+    "speech": 2.019,
+    "quietStart": 536
+   },
+   "sfx": [
+    {
+     "name": "squeak",
+     "at": 1.875
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "start": 690,
+   "frames": 31,
+   "action": "Стул опасно шатается.",
+   "face": "страх",
+   "line": null,
+   "sfx": [
+    {
+     "name": "squeak",
+     "at": 0.129
+    },
+    {
+     "name": "squeak",
+     "at": 0.775
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "start": 721,
+   "frames": 31,
+   "action": "Стул разваливается, Витя падает в кучу досок.",
+   "face": "ужас",
+   "line": null,
+   "sfx": [
+    {
+     "name": "crash",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "start": 752,
+   "frames": 78,
+   "action": "Лёжа в обломках, Витя поднимает палец.",
+   "face": "невозмутимость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Он не сломался. Он перешёл в режим ковра.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 2.782,
+    "quietStart": 596
+   },
+   "sfx": []
+  },
+  {
+   "index": 13,
+   "start": 830,
+   "frames": 43,
+   "action": "Стук в дверь. Лёха берётся за ручку и открывает.",
+   "face": "настороженность",
+   "line": null,
+   "sfx": [
+    {
+     "name": "knock",
+     "at": 0.036
+    },
+    {
+     "name": "knock",
+     "at": 0.358
+    },
+    {
+     "name": "creak",
+     "at": 0.985
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "start": 873,
+   "frames": 84,
+   "action": "В дверях тётя Зина в бигуди.",
+   "face": "подозрение и гнев",
+   "line": {
+    "speaker": "zina",
+    "text": "Витя, у меня с балкона стул пропал. Это не он?",
+    "emotion": "angry",
+    "lead": 0.18,
+    "speech": 3.025,
+    "quietStart": 674
+   },
+   "sfx": []
+  },
+  {
+   "index": 15,
+   "start": 957,
+   "frames": 104,
+   "action": "Финальная шутка из-под обломков.",
+   "face": "жалкая улыбка",
+   "line": {
+    "speaker": "vitya",
+    "text": "Это уже не стул. Это конструктор. Забирайте бесплатно!",
+    "emotion": "embarrassed",
+    "lead": 0.18,
+    "speech": 3.865,
+    "quietStart": 758
+   },
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 3.987
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "start": 1061,
+   "frames": 29,
+   "action": "",
+   "face": "",
+   "line": null,
+   "sfx": []
+  }
+ ]
+}

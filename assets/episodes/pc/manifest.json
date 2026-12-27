@@ -1,0 +1,368 @@
+{
+ "id": "pc",
+ "number": 2,
+ "title": "Системный администратор от бога",
+ "description": "Браузер завис. Витя знает, как это лечить: молотком.",
+ "fps": 24,
+ "width": 1080,
+ "height": 1920,
+ "duration": 50.79,
+ "cast": [
+  {
+   "id": "vitya",
+   "name": "Витя",
+   "role": "главный герой, самопровозглашённый гений",
+   "voice": "6ada82e315e648b6a30a2e2210844cbf",
+   "voiceName": "Дерзкий Парень",
+   "color": "#FFD23F"
+  },
+  {
+   "id": "lyoha",
+   "name": "Лёха",
+   "role": "лучший друг, голос здравого смысла",
+   "voice": "c962ed46edfd419abc530d1e33a7435f",
+   "voiceName": "Молодой Русский Рассказчик",
+   "color": "#3BB7A5"
+  }
+ ],
+ "segments": [
+  {
+   "index": 0,
+   "start": 0,
+   "frames": 64,
+   "action": "Лёха показывает на монитор с двумя тысячами вкладок.",
+   "face": "растерянность",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Вить, браузер завис. Глянешь?",
+    "emotion": "sad",
+    "lead": 0.18,
+    "speech": 2.179,
+    "quietStart": 0
+   },
+   "sfx": []
+  },
+  {
+   "index": 1,
+   "start": 64,
+   "frames": 100,
+   "action": "Витя тычет в себя большим пальцем.",
+   "face": "величие",
+   "line": {
+    "speaker": "vitya",
+    "text": "Отойди. Перед тобой системный администратор от бога.",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 3.705,
+    "quietStart": 64
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "start": 164,
+   "frames": 47,
+   "action": "Лёха даёт разумный совет.",
+   "face": "спокойствие",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Просто перезагрузи.",
+    "emotion": "neutral",
+    "lead": 0.18,
+    "speech": 1.468,
+    "quietStart": 164
+   },
+   "sfx": []
+  },
+  {
+   "index": 3,
+   "start": 211,
+   "frames": 91,
+   "action": "Витя отмахивается.",
+   "face": "снисхождение",
+   "line": {
+    "speaker": "vitya",
+    "text": "Перезагрузка — для тех, кто боится разобраться.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 3.293,
+    "quietStart": 211
+   },
+   "sfx": []
+  },
+  {
+   "index": 4,
+   "start": 302,
+   "frames": 31,
+   "action": "Витя берёт отвёртку со стола.",
+   "face": "сосредоточенность",
+   "line": null,
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.581
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "start": 333,
+   "frames": 80,
+   "action": "Витя крутит отвёрткой в корпусе монитора. Экран падает в ошибку.",
+   "face": "азарт хирурга",
+   "line": {
+    "speaker": "vitya",
+    "text": "Сначала выкрутим из него вирус. Вручную!",
+    "emotion": "excited",
+    "lead": 0.18,
+    "speech": 2.858,
+    "quietStart": 302
+   },
+   "sfx": [
+    {
+     "name": "click",
+     "at": 1.0
+    },
+    {
+     "name": "click",
+     "at": 2.0
+    },
+    {
+     "name": "zap",
+     "at": 2.667
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "start": 413,
+   "frames": 58,
+   "action": "Крупно: синий экран.",
+   "face": "удивление",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Там написано: мозг не найден.",
+    "emotion": "surprised",
+    "lead": 0.18,
+    "speech": 1.929,
+    "quietStart": 382
+   },
+   "sfx": []
+  },
+  {
+   "index": 7,
+   "start": 471,
+   "frames": 84,
+   "action": "Витя невозмутим.",
+   "face": "сарказм",
+   "line": {
+    "speaker": "vitya",
+    "text": "Это он про тебя. Не принимай близко к сердцу.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 3.012,
+    "quietStart": 440
+   },
+   "sfx": []
+  },
+  {
+   "index": 8,
+   "start": 555,
+   "frames": 36,
+   "action": "Кладёт отвёртку, берёт молоток.",
+   "face": "хитрый прищур",
+   "line": null,
+   "sfx": [
+    {
+     "name": "pop",
+     "at": 0.9
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "start": 591,
+   "frames": 76,
+   "action": "Молоток над головой.",
+   "face": "боевая злость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Вирус сидит внутри. Его надо напугать!",
+    "emotion": "angry",
+    "lead": 0.18,
+    "speech": 2.705,
+    "quietStart": 524
+   },
+   "sfx": []
+  },
+  {
+   "index": 10,
+   "start": 667,
+   "frames": 45,
+   "action": "Лёха машет руками.",
+   "face": "паника",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Только не молотком!",
+    "emotion": "scared",
+    "lead": 0.18,
+    "speech": 1.391,
+    "quietStart": 600
+   },
+   "sfx": []
+  },
+  {
+   "index": 11,
+   "start": 712,
+   "frames": 22,
+   "action": "Удар молотком точно в экран. Трещины.",
+   "face": "восторг",
+   "line": null,
+   "sfx": [
+    {
+     "name": "crash",
+     "at": 0.412
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "start": 734,
+   "frames": 67,
+   "action": "Монитор дымится. Витя доволен.",
+   "face": "триумф",
+   "line": {
+    "speaker": "vitya",
+    "text": "Всё! Браузер больше не зависает.",
+    "emotion": "proud",
+    "lead": 0.18,
+    "speech": 2.32,
+    "quietStart": 645
+   },
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "start": 801,
+   "frames": 52,
+   "action": "Лёха смотрит на обломки.",
+   "face": "пустой взгляд",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Он больше не существует.",
+    "emotion": "flat",
+    "lead": 0.18,
+    "speech": 1.698,
+    "quietStart": 712
+   },
+   "sfx": []
+  },
+  {
+   "index": 14,
+   "start": 853,
+   "frames": 90,
+   "action": "Витя объясняет теорию.",
+   "face": "мудрость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Нет компьютера — нет проблем. Это оптимизация.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 3.286,
+    "quietStart": 764
+   },
+   "sfx": []
+  },
+  {
+   "index": 15,
+   "start": 943,
+   "frames": 69,
+   "action": "Откладывает молоток и прикладывает скотч к экрану.",
+   "face": "радость",
+   "line": {
+    "speaker": "vitya",
+    "text": "Замотаю скотчем, и будет как новый!",
+    "emotion": "happy",
+    "lead": 0.18,
+    "speech": 2.404,
+    "quietStart": 854
+   },
+   "sfx": [
+    {
+     "name": "scribble",
+     "at": 1.581
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "start": 1012,
+   "frames": 86,
+   "action": "Неожиданный поворот.",
+   "face": "довольная ухмылка",
+   "line": {
+    "speaker": "lyoha",
+    "text": "Кстати, Вить. Это твой компьютер. Мой дома.",
+    "emotion": "smug",
+    "lead": 0.18,
+    "speech": 3.108,
+    "quietStart": 923
+   },
+   "sfx": []
+  },
+  {
+   "index": 17,
+   "start": 1098,
+   "frames": 31,
+   "action": "До Вити доходит.",
+   "face": "ужас осознания",
+   "line": null,
+   "sfx": [
+    {
+     "name": "trombone",
+     "at": 0.129
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "start": 1129,
+   "frames": 64,
+   "action": "Витя хватается за голову.",
+   "face": "паника",
+   "line": {
+    "speaker": "vitya",
+    "text": "ЛЁХА! Срочно перезагрузи его!",
+    "emotion": "scared",
+    "lead": 0.18,
+    "speech": 2.166,
+    "quietStart": 1009
+   },
+   "sfx": []
+  },
+  {
+   "index": 19,
+   "start": 1193,
+   "frames": 26,
+   "action": "",
+   "face": "",
+   "line": null,
+   "sfx": [
+    {
+     "name": "ding",
+     "at": 0.0
+    }
+   ]
+  }
+ ]
+}
